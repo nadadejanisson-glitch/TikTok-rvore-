@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173F2D"/>
+      <stop offset="1" stop-color="#0B2118"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A5F3B5"/>
+      <stop offset="1" stop-color="#45B978"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+  <circle cx="512" cy="420" r="286" fill="#214F39" opacity=".55"/>
+  <path d="M512 690 C510 570 508 455 512 330" fill="none" stroke="#D9B879" stroke-width="34" stroke-linecap="round"/>
+  <path d="M508 520 C420 500 355 440 338 350 C430 354 492 407 508 520Z" fill="url(#leaf)"/>
+  <path d="M518 455 C535 350 602 286 700 275 C690 375 622 438 518 455Z" fill="#79D995"/>
+  <path d="M510 610 C415 605 350 552 326 465 C422 468 490 520 510 610Z" fill="#4EBE7B"/>
+  <path d="M520 570 C540 480 605 425 695 420 C681 510 614 565 520 570Z" fill="#A5F3B5"/>
+  <path d="M512 692 C445 714 392 751 365 802 C456 815 501 774 512 692Z" fill="#4EBE7B"/>
+  <path d="M512 692 C580 714 633 751 660 802 C569 815 523 774 512 692Z" fill="#79D995"/>
+  <path d="M310 810 Q512 765 714 810" fill="none" stroke="#D9B879" stroke-width="24" stroke-linecap="round"/>
+  <text x="512" y="900" text-anchor="middle" font-family="Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="2" fill="#FFFFFF">TIKTOK ÁRVORE</text>
+</svg>
